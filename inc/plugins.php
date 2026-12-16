@@ -25,35 +25,17 @@ function reikiflow_plugin_notice()
         'repo_url' => 'https://wordpress.org/plugins/ws-form/',
     ),
     array(
-        'name'     => 'Advanced Custom Fields',
-        'slug'     => 'advanced-custom-fields/acf.php',
-        'search'   => 'ACF',
-        'repo_url' => 'https://wordpress.org/plugins/advanced-custom-fields/',
-    ),
-    array(
         'name'     => 'Polylang',
         'slug'     => 'polylang/polylang.php',
         'search'   => 'Polylang',
         'repo_url' => 'https://wordpress.org/plugins/polylang/',
     ),
     array(
-        'name'     => 'KC Single Testimonial',
-        'slug'     => 'kc-single-testimonial/kc-single-testimonial.php',
-        'search'   => 'KC Single Testimonial',
-        'repo_url' => 'https://github.com/g-i-kala/wp-custom-block-kc-single-testimonial',
+        'name'     => 'Reiki Flow Core',
+        'slug'     => 'reikiflow-core/reikiflow-core.php',
+        'search'   => 'Reiki Flow Core',
+        'repo_url' => admin_url('plugins.php'),
     ),
-    array(
-        'name'     => 'KC Testimonials Grid',
-        'slug'     => 'kc-testimonials-grid/kc-testimonials-grid.php',
-        'search'   => 'KC Testimonials Grid',
-        'repo_url' => 'https://github.com/g-i-kala/wp-custom-block-kc-testimonials-grid',
-    ),
-    array(
-    'name'     => 'K::C ACF Testimonials',
-    'slug'     => 'kc-acf-testimonials/kc-acf-testimonials.php',
-    'search'   => 'K::C ACF Testimonials',
-    'repo_url' => 'https://github.com/g-i-kala/wp-cpt-kc-acf-testimonials',
-),
 );
 
 

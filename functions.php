@@ -232,31 +232,7 @@ function reikiflow_polylang_switcher_shortcode()
 add_shortcode('reikiflow_polylang_switcher', 'reikiflow_polylang_switcher_shortcode');
 
 
-/**
- * ---------------------------------------------------------------------------
- * WS-Form helpers
- * ---------------------------------------------------------------------------
- */
-
-function reikiflow_newsletter_form_shortcode()
-{
-    $current_locale = determine_locale();
-    $is_english     = (in_array($current_locale, ['en_GB', 'en_US']));
-    $form_id        = $is_english ? 5 : 7;
-
-    return do_shortcode(sprintf('[ws_form id="%d"]', $form_id));
-}
-add_shortcode('reikiflow_newsletter', 'reikiflow_newsletter_form_shortcode');
-
-function reikiflow_contact_form_shortcode()
-{
-    $current_locale = determine_locale();
-    $is_english     = ($current_locale === 'en_US');
-    $form_id        = $is_english ? 1 : 2;
-
-    return do_shortcode(sprintf('[ws_form id="%d"]', $form_id));
-}
-add_shortcode('reikiflow_contact_form', 'reikiflow_contact_form_shortcode');
+// Form shortcodes ([reikiflow_newsletter], [reikiflow_contact_form], [reikiflow_ebook]) live in the reikiflow-core plugin.
 
 
 /**
