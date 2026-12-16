@@ -172,67 +172,7 @@
   box-shadow: none;
 }
 
-/* ============================================================
-   FOOTER
-   ============================================================ */
-
-.site-footer {
-  background-color: var(--wp--preset--color--muted);
-  color: var(--wp--preset--color--contrast);
-}
-
-.footer-columns {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--wp--preset--spacing--80);
-}
-
-.footer-col {
-  display: flex;
-  flex-direction: column;
-  gap: var(--wp--preset--spacing--20);
-  min-width: 200px;
-  flex: 1;
-}
-
-.footer-heading {
-  margin-bottom: var(--wp--preset--spacing--20);
-  font-family: var(--wp--preset--font-family--heading);
-  font-size: var(--wp--preset--font-size--sm);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--wp--preset--color--contrast);
-}
-
-.footer-col a {
-  color: var(--wp--preset--color--contrast);
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
-
-.footer-col a:hover {
-  color: var(--wp--preset--color--primary);
-}
-
-.footer-legal,
-.footer-copyright {
-  text-align: center;
-  font-size: var(--wp--preset--font-size--sm);
-  color: var(--wp--preset--color--contrast);
-}
-
-.footer-legal a,
-.footer-copyright a {
-  color: var(--wp--preset--color--contrast);
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
-
-.footer-legal a:hover,
-.footer-copyright a:hover {
-  color: var(--wp--preset--color--primary);
-}
+/* Footer: see style.css (Footer styling) */
 
 /* ============================================================
    PATTERNS / COMMON

@@ -27,7 +27,7 @@ function reikiflow_setup()
     register_block_pattern_category(
         'reikiflow',
         array(
-            'label' => __('ReikiFlow', 'reikiflow'),
+            'label' => __('Reiki Flow', 'reikiflow'),
         )
     );
 

@@ -1,0 +1,33 @@
+<!-- wp:group {"tagName":"header","align":"full","className":"site-header","layout":{"type":"constrained"}} -->
+<header class="wp-block-group alignfull site-header">
+  <!-- wp:group {"align":"wide","className":"site-header__inner","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+  <div class="wp-block-group alignwide site-header__inner">
+    <!-- wp:group {"className":"site-header__left","layout":{"type":"flex","verticalAlignment":"center"}} -->
+    <div class="wp-block-group site-header__left">
+      <!-- wp:site-logo {"width":180,"shouldSyncIcon":false,"className":"site-logo"} /-->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"className":"site-header__center","layout":{"type":"flex","justifyContent":"center","verticalAlignment":"center"}} -->
+    <div class="wp-block-group site-header__center">
+      <!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","orientation":"horizontal","justifyContent":"center"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"fontSize":"base"} -->
+        <!-- wp:navigation-link {"label":"O Reiki","url":"/pl/o-reiki/","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"Oferta","url":"/pl/oferta/","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"Cennik","url":"/pl/cennik/","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"O mnie","url":"/pl/o-mnie/","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"Rezerwuj","url":"/pl/rezerwuj/","kind":"custom","isTopLevelLink":true} /-->
+      <!-- /wp:navigation -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"className":"site-header__right","layout":{"type":"flex","justifyContent":"right","verticalAlignment":"center"}} -->
+    <div class="wp-block-group site-header__right site-header__langswitch">
+      <!-- wp:shortcode -->
+      [reikiflow_polylang_switcher]
+      <!-- /wp:shortcode -->
+    </div>
+    <!-- /wp:group -->
+  </div>
+  <!-- /wp:group -->
+</header>
+<!-- /wp:group -->

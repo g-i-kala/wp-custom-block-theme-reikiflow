@@ -219,7 +219,8 @@ a {
 /* Footer styling */
 
 .site-footer {
-  padding-block: var(--wp--preset--spacing--80);
+  padding-top: var(--wp--preset--spacing--120);
+  padding-bottom: 0;
   background: var(--wp--preset--color--base);
 }
 
@@ -284,7 +285,21 @@ a {
 }
 
 .site-footer__bottom {
-  padding-top: var(--wp--preset--spacing--20);
+  margin-top: var(--wp--preset--spacing--100);
+  padding-block: var(--wp--preset--spacing--60);
+  background: var(--wp--preset--color--muted);
+  display: grid;
+  gap: var(--wp--preset--spacing--20);
+}
+
+.footer-copyright {
+  margin: 0;
+  text-align: center;
+  font-size: var(--wp--preset--font-size--sm);
+}
+
+.footer-copyright a {
+  color: inherit;
 }
 
 .footer-legal-list {
@@ -312,6 +327,14 @@ a {
 .footer-col--newsletter {
   display: grid;
   gap: 0.75rem;
+}
+
+.footer-col--newsletter .footer-heading {
+  text-align: center;
+}
+
+.footer-col--quicklinks {
+  justify-self: end;
 }
 
 @media (max-width: 781px) {
@@ -370,7 +393,7 @@ a {
 .site-footer .footer-col--newsletter select {
   width: 100%;
   border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent);
-  border-radius: 0.75rem;
+  border-radius: var(--wp--custom--radius--button);
   background: var(--wp--preset--color--base);
   color: var(--wp--preset--color--contrast);
   padding: 0.5rem 0.7rem;
@@ -388,36 +411,34 @@ a {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--wp--preset--color--accent) 18%, transparent);
 }
 
-.site-footer .footer-col--newsletter .wsf-button {
+.wsf-form .wsf-button {
   display: inline-flex;
   width: auto !important;
-  align-self: center;
   justify-content: center;
-  margin-inline: auto;
-  background: transparent !important;
-  color: var(--wp--preset--color--contrast) !important;
-  border: 2px solid var(--wp--preset--color--contrast) !important;
-  border-radius: 10px;
-  padding-top: 0.6rem;
-  padding-right: 1.5rem;
-  padding-bottom: 0.7rem;
-  padding-left: 1.5rem;
-  font-family: var(--wp--preset--font-family--system);
-  font-size: var(--wp--preset--font-size--sm);
-  font-style: normal;
-  font-weight: 400;
-  box-shadow: none;
+  background: var(--wp--preset--color--accent) !important;
+  color: var(--wp--preset--color--base) !important;
+  border: 1.5px solid var(--wp--preset--color--accent) !important;
+  border-radius: var(--wp--custom--radius--button) !important;
+  padding: 0.8rem 1.5rem !important;
+  font-family: var(--wp--preset--font-family--body) !important;
+  font-size: 0.9375rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  box-shadow: var(--wp--preset--shadow--soft) !important;
   cursor: pointer;
-  transition:
-    background-color 0.25s ease,
-    color 0.25s ease,
-    transform 0.25s ease,
-    border-color 0.25s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.site-footer .footer-col--newsletter .wsf-button:hover {
-  background: var(--wp--preset--color--accent);
-  transform: translateY(-1px);
+.site-footer .footer-col--newsletter .wsf-button {
+  align-self: center;
+  margin-inline: auto;
+}
+
+.wsf-form .wsf-button:hover,
+.wsf-form .wsf-button:focus-visible {
+  background: var(--wp--custom--color--accent-hover) !important;
+  border-color: var(--wp--custom--color--accent-hover) !important;
 }
 
 .site-footer .footer-col--newsletter .wsf-invalid-feedback {
@@ -474,7 +495,7 @@ a {
 .site-contact-form select {
   width: 100%;
   border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent);
-  border-radius: 0.75rem;
+  border-radius: var(--wp--custom--radius--button);
   background: var(--wp--preset--color--base);
   color: var(--wp--preset--color--contrast);
   padding: 0.5rem 0.7rem;
@@ -535,44 +556,8 @@ a {
 }
 
 .site-contact-form .wsf-button {
-  display: inline-flex;
-  width: auto !important;
   align-self: center;
-  justify-content: center;
   margin-inline: auto;
-  background-color: var(--wp--preset--color--contrast) !important;
-  border-color: var(--wp--preset--color--contrast) !important;
-  color: var(--wp--preset--color--base) !important;
-  border: 0;
-  border-radius: 10px;
-  padding-top: 0.6rem;
-  padding-right: 1.5rem;
-  padding-bottom: 0.7rem;
-  padding-left: 1.5rem;
-  font-family: var(--wp--preset--font-family--system);
-  font-size: var(--wp--preset--font-size--sm);
-  font-style: normal;
-  font-weight: 400;
-  box-shadow: var(--wp--preset--shadow--natural);
-  cursor: pointer;
-  transition:
-    background-color 0.25s ease,
-    color 0.25s ease,
-    transform 0.25s ease,
-    border-color 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.site-contact-form .wsf-button:hover {
-  background: var(--wp--preset--color--accent) !important;
-  color: var(--wp--preset--color--base) !important;
-  border-color: var(--wp--preset--color--accent) !important;
-  transform: translateY(-1px);
-}
-
-.site-contact-form .wsf-button:focus {
-  outline: none;
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--wp--preset--color--accent) 18%, transparent);
 }
 
 @media (max-width: 781px) {
@@ -609,4 +594,77 @@ a {
   max-width: var(--wp--style--global--wide-size);
   width: 100%;
   margin-inline: auto;
+}
+
+/* ============================================================
+   Patterns (wariant C)
+   ============================================================ */
+
+/* Light card on a photo (pattern „Tekst na zdjęciu”) */
+.rf-glass {
+  background: color-mix(in srgb, var(--wp--preset--color--base) 88%, transparent);
+  border-radius: var(--wp--custom--radius--card);
+  padding: var(--wp--preset--spacing--100);
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+/* Quote band: italic quote, author underneath, tight */
+.rf-quote-band > p {
+  margin-block: 0;
+  font-size: var(--wp--preset--font-size--lg);
+}
+
+.rf-quote-band > p + p {
+  margin-block-start: var(--wp--preset--spacing--20);
+  font-size: var(--wp--preset--font-size--base);
+}
+
+/* FAQ: soft separators between questions */
+.rf-faq .wp-block-details {
+  border-bottom: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 12%, transparent);
+  padding-block: var(--wp--preset--spacing--50);
+}
+
+.rf-faq .wp-block-details summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Cards: last child without extra bottom margin */
+:where(.is-style-card-blue, .is-style-card-lemon, .is-style-card-green) > :last-child {
+  margin-block-end: 0;
+}
+
+/* Footer columns start at the same height (global blockGap would push 2nd/3rd down) */
+.site-footer__inner > * {
+  margin-block-start: 0;
+}
+
+/* WS Form fields everywhere: light border, button radius, accent focus */
+.wsf-form .wsf-field:is([type='email'], [type='text'], [type='tel'], [type='number']),
+.wsf-form textarea.wsf-field,
+.wsf-form select.wsf-field {
+  border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent) !important;
+  border-radius: var(--wp--custom--radius--button) !important;
+  background: var(--wp--preset--color--base);
+  font-family: var(--wp--preset--font-family--body);
+}
+
+.wsf-form .wsf-field:is([type='email'], [type='text'], [type='tel'], [type='number']):focus,
+.wsf-form textarea.wsf-field:focus,
+.wsf-form select.wsf-field:focus {
+  outline: none;
+  border-color: var(--wp--preset--color--accent) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--wp--preset--color--accent) 18%, transparent);
+}
+
+/* Full-width sections sit flush: header, main, footer and full-width bands without gaps
+   (sections carry their own vertical padding). */
+.wp-site-blocks > * {
+  margin-block-start: 0;
+}
+
+.wp-block-post-content > .alignfull {
+  margin-block: 0;
 }
