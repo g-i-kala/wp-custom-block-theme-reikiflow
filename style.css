@@ -90,29 +90,30 @@ h4 {
   color: var(--wp--preset--color--contrast);
 }
 
-/* Button hover state  - core button block still does not have this and it can't be done in theme.json! */
+/* Buttons (wariant C): hover/colors live in theme.json; here only transitions, focus and outline hover */
 
 .wp-block-button__link,
 a {
-  transition: 0.3s;
+  transition: 0.2s;
 }
 
-.wp-block-button.is-style-fill .wp-block-button__link:hover,
-#commentform .form-submit.wp-block-button input:hover {
-  background: var(--wp--preset--color--base);
-  color: var(--wp--preset--color--contrast);
-}
-
-.wp-block-button .wp-block-button__link:hover {
-  background: var(--wp--preset--color--base);
-  color: var(--wp--preset--color--contrast);
-  border-color: var(--wp--preset--color--contrast);
+.wp-element-button:focus-visible,
+.wp-block-button__link:focus-visible {
+  outline: 2px solid var(--wp--preset--color--accent);
+  outline-offset: 3px;
 }
 
 .wp-block-button.is-style-outline .wp-block-button__link:hover {
-  background: var(--wp--preset--color--contrast);
+  background: var(--wp--preset--color--accent);
   color: var(--wp--preset--color--base);
-  border-color: var(--wp--preset--color--contrast);
+  border-color: var(--wp--preset--color--accent);
+}
+
+/* Accent in headings: italicised words switch to Cardo (e.g. "Journey *Within*") */
+:where(h1, h2, h3, h4, .wp-block-heading) em {
+  font-family: var(--wp--preset--font-family--serif);
+  font-weight: 400;
+  letter-spacing: 0;
 }
 
 .wp-block-navigation a,

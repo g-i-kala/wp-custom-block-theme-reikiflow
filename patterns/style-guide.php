@@ -46,8 +46,8 @@
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button">More Info</a></div>
 <!-- /wp:button -->
 
-<!-- wp:button {"className":"is-style-blue-btn"} -->
-<div class="wp-block-button is-style-blue-btn"><a class="wp-block-button__link wp-element-button">More Info</a></div>
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button">More Info</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-text-btn ic-btn-arrow-right"} -->

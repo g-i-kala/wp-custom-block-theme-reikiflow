@@ -1,27 +1,24 @@
-/* Text Button */
-/* This is a little more complex as it allows you to also use the "icon button" classes built into this theme - Tutorial here: XXXX  */
-/* The colors are just for demo - it's advised that once you have set up your custom colors, you use the variable instead of the hardcoded hex value */
+/* Text button: a button that reads as a link (accent colour, underline, no box) */
 
 .is-style-text-btn .wp-block-button__link {
-  color: inherit;
+  color: var(--wp--preset--color--accent);
   background: transparent !important;
   border: none !important;
-}
-
-.is-style-text-btn .wp-block-button__link {
-  border-bottom: 1px solid #444 !important;
-  padding-left: 0;
-  padding-right: 0;
+  box-shadow: none !important;
   border-radius: 0;
-  padding-bottom: 3px;
-  margin-bottom: 8px;
+  padding: 0 0 3px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
 }
 
 .is-style-text-btn .wp-block-button__link:hover {
-  border-color: transparent !important;
+  color: var(--wp--custom--color--accent-hover);
+  background: transparent !important;
+  text-decoration-color: transparent;
 }
 
-/* This to use the Button Icon classes */
+/* Keeps the icon-button classes working */
 .is-style-text-btn[class^="ic-btn-"] .wp-block-button__link::after,
 .is-style-text-btn[class*=" ic-btn-"] .wp-block-button__link::after {
   padding-left: 2px;

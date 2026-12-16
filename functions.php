@@ -112,39 +112,20 @@ function reikiflow_block_categories($categories)
 }
 add_filter('block_categories_all', 'reikiflow_block_categories');
 
-// Register Block Styles Examples
-function kc_bt_temp_register_block_styles()
+// Register block styles (text button, list styles). Card styles live in /styles/*.json
+function reikiflow_register_block_styles()
 {
 
     if (! function_exists('register_block_style')) {
         return;
     }
 
-    // Blue Button - example of a custom colored button with hover state
-    register_block_style(
-        'core/button',
-        array(
-            'name'         => 'blue-btn',
-            'label'        => __('Blue', 'kc-bt-temp'),
-            'is_default'   => false,
-        )
-    );
-
-    wp_enqueue_block_style(
-        'core/button',
-        array(
-            'handle' => "kc-bt-temp-blue-btn",
-            'src'    => get_theme_file_uri("assets/css/block-styles/blue-button.css"),
-            'path'   => get_theme_file_path("assets/css/block-styles/blue-button.css"),
-        )
-    );
-
     // Text Only Button
     register_block_style(
         'core/button',
         array(
             'name'         => 'text-btn',
-            'label'        => __('Text', 'kc-bt-temp'),
+            'label'        => __('Text', 'reikiflow'),
             'is_default'   => false,
         )
     );
@@ -152,22 +133,9 @@ function kc_bt_temp_register_block_styles()
     wp_enqueue_block_style(
         'core/button',
         array(
-            'handle' => "kc-bt-temp-text-btn",
+            'handle' => "reikiflow-text-btn",
             'src'    => get_theme_file_uri("assets/css/block-styles/text-button.css"),
             'path'   => get_theme_file_path("assets/css/block-styles/text-button.css"),
-        )
-    );
-
-    // Group Style - removes the default top margin
-    register_block_style(
-        'core/group',
-        array(
-            'name'         => 'starter-group',
-            'label'        => __('margin-top-0', 'kc-bt-temp'),
-            'is_default'   => false,
-            'inline_style' => '
-            .is-style-starter-group { margin-block-start: 0 !important; }
-            ',
         )
     );
 
@@ -176,7 +144,7 @@ function kc_bt_temp_register_block_styles()
         'core/list',
         array(
             'name'         => 'checkmark-list',
-            'label'        => __('Checkmark', 'kc-bt-temp'),
+            'label'        => __('Checkmark', 'reikiflow'),
             'inline_style' => '
             ul.is-style-checkmark-list {
                 list-style-type: "\2713";
@@ -195,7 +163,7 @@ function kc_bt_temp_register_block_styles()
         'core/list',
         array(
             'name'         => 'arrow-list',
-            'label'        => __('Arrow Right', 'kc-bt-temp'),
+            'label'        => __('Arrow Right', 'reikiflow'),
             'inline_style' => '
             ul.is-style-arrow-list {
                 list-style-type: "\2192";
@@ -209,7 +177,7 @@ function kc_bt_temp_register_block_styles()
     );
 
 }
-add_action('init', 'kc_bt_temp_register_block_styles');
+add_action('init', 'reikiflow_register_block_styles');
 
 
 /**
@@ -218,7 +186,7 @@ add_action('init', 'kc_bt_temp_register_block_styles');
 function reikiflow_enqueue_assets()
 {
     wp_enqueue_style(
-        'reikiflow-theme-css',
+        'reikiflow-main-css',
         get_theme_file_uri('assets/css/theme.css'),
         array(),
         filemtime(get_theme_file_path('assets/css/theme.css'))
@@ -241,14 +209,6 @@ function reikiflow_enqueue_editor_assets()
 add_action('enqueue_block_editor_assets', 'reikiflow_enqueue_editor_assets');
 
 // Language switch
-
-function reikiflow_lang_switch_shortcode()
-{
-    ob_start();
-    reikiflow_lang_switch();
-    return ob_get_clean();
-}
-add_shortcode('reikiflow_lang_switch', 'reikiflow_lang_switch_shortcode');
 
 function reikiflow_polylang_switcher_shortcode()
 {
