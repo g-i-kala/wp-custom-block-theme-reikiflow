@@ -609,6 +609,49 @@ a {
   margin-inline: auto;
 }
 
+/* Section without a photo: light blue background, content in a white card */
+.rf-section-soft {
+  background: color-mix(in srgb, var(--wp--preset--color--primary) 14%, var(--wp--preset--color--base));
+}
+
+/* Consecutive soft sections read as one band: no double spacing between them */
+.rf-section-soft + .rf-section-soft {
+  padding-top: 0 !important;
+}
+
+.rf-card,
+.rf-section-soft .rf-testimonial {
+  background: var(--wp--preset--color--base);
+  border-radius: var(--wp--custom--radius--card);
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--wp--preset--color--accent) 8%, transparent);
+}
+
+.rf-card {
+  padding: var(--wp--preset--spacing--100);
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+@media (max-width: 600px) {
+  .rf-card {
+    padding: var(--wp--preset--spacing--60);
+  }
+}
+
+/* Section buttons centred in cards (on a photo and on a soft background) */
+:is(.rf-card, .rf-glass) > .wp-block-buttons {
+  justify-content: center;
+}
+
+.rf-card > :last-child {
+  margin-block-end: 0;
+}
+
+/* Testimonials on a soft section: each opinion in its own card */
+.rf-section-soft .rf-testimonial {
+  padding: var(--wp--preset--spacing--80) var(--wp--preset--spacing--60);
+}
+
 /* Quote band: italic quote, author underneath, tight */
 .rf-quote-band > p {
   margin-block: 0;
