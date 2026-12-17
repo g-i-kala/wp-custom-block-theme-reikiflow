@@ -461,13 +461,22 @@ a {
   gap: 1rem;
 }
 
+/* Keep WS Form's flex grid (fields at 50% sit side by side); only add row spacing */
 .site-contact-form .wsf-grid.wsf-fields {
-  display: grid;
-  gap: 1rem;
+  row-gap: 1rem;
+}
+
+/* Phone: half-width fields (first/last name) full width, one under another */
+@media (max-width: 600px) {
+  .site-contact-form .wsf-extra-small-6 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
 }
 
 .site-contact-form .wsf-field-wrapper {
   display: grid;
+  align-content: start; /* field next to one with an error message keeps its height */
   gap: 0.4rem;
   margin: 0;
 }
@@ -519,7 +528,8 @@ a {
   gap: 0.5rem;
 }
 
-.site-contact-form .wsf-field-wrapper[data-type='checkbox'] > div {
+/* Not the validation message: WS Form hides it until the form is submitted */
+.site-contact-form .wsf-field-wrapper[data-type='checkbox'] > div:not(.wsf-invalid-feedback) {
   display: grid;
   gap: 0.5rem;
 }
@@ -650,6 +660,12 @@ a {
 /* Testimonials on a soft section: each opinion in its own card */
 .rf-section-soft .rf-testimonial {
   padding: var(--wp--preset--spacing--80) var(--wp--preset--spacing--60);
+}
+
+/* Booking: TidyCal on a photo, centred, not wider than the original (~1000 px) */
+.rf-booking .tidycal-embed {
+  max-width: 1000px;
+  margin-inline: auto;
 }
 
 /* Quote band: italic quote, author underneath, tight */
