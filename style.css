@@ -668,6 +668,28 @@ a {
   margin-inline: auto;
 }
 
+/* Home hero: kanji 霊気 on the left, as in the original (decorative).
+   Only on wide screens — on narrower ones it would overlap the text.
+   Text block narrower (as the original's 50% column), leaving room for the kanji. */
+.rf-hero-kanji > .wp-block-cover__inner-container {
+  max-width: 560px;
+}
+
+@media (min-width: 1100px) {
+  .rf-hero-kanji::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: max(var(--wp--preset--spacing--60), calc(50% - 520px));
+    height: 60%;
+    aspect-ratio: 300 / 648;
+    transform: translateY(-50%);
+    background: url("assets/images/reiki-kanji.svg") no-repeat center / contain;
+    pointer-events: none;
+  }
+}
+
 /* About Me: diplomas small, side by side (click opens full size) */
 .rf-diplomas {
   max-width: 640px;
