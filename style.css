@@ -668,6 +668,36 @@ a {
   margin-inline: auto;
 }
 
+/* About Me: diplomas small, side by side (click opens full size) */
+.rf-diplomas {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+/* Resources: two cards on a photo, equal height, buttons at the bottom */
+.rf-resources > .wp-block-column > .rf-glass {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rf-resources > .wp-block-column > .rf-glass > * {
+  width: 100%;
+}
+
+.rf-resources .rf-glass > h3 {
+  text-align: center;
+}
+
+.rf-resources .rf-glass > .wp-block-buttons {
+  justify-content: center;
+}
+
+.rf-resources .rf-glass > .wp-block-buttons {
+  margin-block-start: auto;
+  padding-block-start: var(--wp--preset--spacing--40);
+}
+
 /* Quote band: italic quote, author underneath, tight */
 .rf-quote-band > p {
   margin-block: 0;
